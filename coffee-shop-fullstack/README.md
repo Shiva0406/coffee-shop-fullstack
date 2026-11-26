@@ -213,7 +213,7 @@ Kubernetes:
 kubectl delete namespace coffee-shop
 ```
 
-Deleting the namespace also deletes its PVC and associated claim.  Whether the underlying storage is retained depends on the StorageClass reclaim policy.
+Deleting the namespace also deletes its PVC and associated claim. Whether the underlying storage is retained depends on the StorageClass reclaim policy.
 
 ## Notes
 
