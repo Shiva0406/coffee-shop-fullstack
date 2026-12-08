@@ -157,7 +157,7 @@ Wait and inspect:
 kubectl rollout status deployment/backend -n coffee-shop --timeout=180s
 kubectl rollout status deployment/frontend -n coffee-shop --timeout=180s
 kubectl get all -n coffee-shop
-```
+``` 
 
 ### Access the Kubernetes frontend
 
