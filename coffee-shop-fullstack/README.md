@@ -4,7 +4,7 @@ A small full-stack ordering and billing app:
 - React + Vite frontend served by Nginx
 - FastAPI backend
 - MySQL 8 database
-- Docker, Docker Hub, Docker Compose and Kubernetes manifests  
+- Docker, Docker Hub, Docker Compose and Kubernetes manifests   
 
 The app supports viewing coffee products, adding a product, creating an order, calculating 5% tax on the server, and viewing recent orders.
 
