@@ -1,5 +1,5 @@
 # Brew & Bean — Full-Stack Coffee Shop
-
+ 
 A small full-stack ordering and billing app:
 - React + Vite frontend served by Nginx
 - FastAPI backend
